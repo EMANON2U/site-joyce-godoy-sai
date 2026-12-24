@@ -32,7 +32,8 @@ Para ver no computador, abra o `index.html`.
 
 | Mudança | Onde |
 |---|---|
-| Foto do consultório | salvar como `img/consultorio.jpg` |
+| Foto do consultório | a atual é ilustrativa, gerada por IA: trocar `img/consultorio.jpg` e apagar o `figcaption` |
+| Prévia do link | `img/previa.jpg` (1200×630) e as linhas `og:` do `index.html` |
 | Próximo recesso | texto e `data-fim` no `index.html` |
 | Material "Metas e Reflexões" | endereço do botão "Baixar o material" |
 | Liberar para os buscadores | apagar a linha `<meta name="robots">` do `index.html` |

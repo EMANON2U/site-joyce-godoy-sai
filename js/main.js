@@ -6,12 +6,6 @@
   const aviso = document.querySelector('.recesso');
   if (aviso && new Date() > new Date(aviso.dataset.fim + 'T23:59:59')) aviso.remove();
 
-  $$('[data-foto]').forEach((foto) => {
-    const mostrar = () => { foto.hidden = false; foto.closest('figure').querySelector('figcaption').hidden = true; };
-    if (foto.complete && foto.naturalWidth) mostrar();
-    else foto.addEventListener('load', mostrar);
-  });
-
   const ondas = [
     'M0 21C70 1 140 1 203 13S320 29 390 9',
     'M0 10C97 30 214 27 281 12S359 2 390 8',
