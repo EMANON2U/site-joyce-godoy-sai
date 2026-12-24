@@ -17,7 +17,7 @@ Página de apresentação de uma psicóloga de Itupeva/SP: atendimento para adul
 
 ## Tecnologia
 
-HTML, CSS e JavaScript puros, sem dependências nem etapa de build. Fontes Inter e Cormorant Garamond pelo Google Fonts.
+HTML, CSS e JavaScript puros, sem dependências nem etapa de build. Fontes Inter e Marcellus pelo Google Fonts.
 
 ```
 index.html       conteúdo
