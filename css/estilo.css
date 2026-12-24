@@ -36,7 +36,12 @@ a{color:var(--bordo)}
 .topo{position:sticky;top:0;z-index:20;transition:background-color .35s,box-shadow .35s}
 .topo.rolou{background:var(--claro);box-shadow:0 1px 0 var(--linha),0 10px 24px -20px rgba(74,15,28,.6)}
 .topo-linha{width:min(1136px,100% - 32px);margin-inline:auto;min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.marca{font-family:Parisienne,cursive;font-size:clamp(25px,7vw,30px);line-height:1;color:var(--fundo-escuro);text-decoration:none;white-space:nowrap;display:flex;align-items:center;min-height:44px}
+.marca{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(19px,5.6vw,27px);line-height:1;color:var(--fundo-escuro);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:8px;min-height:44px}
+.marca img{width:clamp(26px,8vw,36px);height:auto}
+.material-texto h2,.assina b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:0}
+.assina{display:flex;flex-direction:column;align-items:center;gap:10px}
+.assina b{display:block;font-size:26px;line-height:1.2}
+.assina span{display:block;font-weight:400;font-size:14px;color:var(--rose)}
 .menu{display:none;gap:32px}
 .menu a{display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:500;color:var(--fundo-escuro);text-decoration:none;background:linear-gradient(currentColor,currentColor) no-repeat 50% calc(100% - 8px)/0 1.5px;transition:background-size .35s var(--saida)}
 .menu a:hover,.menu a[aria-current]{background-size:100% 1.5px}
@@ -234,6 +239,7 @@ h1 em{font-weight:500;position:relative}
   .campo{height:244px;right:-30px;bottom:20px;rotate:-4deg}
 
   .rodape{text-align:left;padding:24px 0}
+  .assina{flex-direction:row;gap:16px}
   .rodape-linha{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(235,195,188,.3);padding-bottom:10px}
   .socorro img{display:inline-block;vertical-align:-4px;margin:0 10px 0 0}
 }
