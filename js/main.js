@@ -65,12 +65,17 @@
       if (calmo.matches) { caixa.open = abrir; return; }
       animacao = corpo.animate(
         [{ height: `${de}px`, opacity: de ? 1 : 0 }, { height: `${abrir ? corpo.scrollHeight : 0}px`, opacity: abrir ? 1 : 0 }],
-        { duration: 450, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'forwards' }
+        { duration: 260, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'forwards' }
       );
       animacao.onfinish = () => { caixa.open = abrir; animacao.cancel(); };
     });
   });
 
+  const gaveta = document.getElementById('menu-cel');
+  gaveta.addEventListener('click', (e) => { if (e.target.closest('a')) gaveta.hidePopover(); });
+  grande.addEventListener('change', () => gaveta.matches(':popover-open') && gaveta.hidePopover());
+
+  document.addEventListener('touchstart', () => {}, { passive: true });
   const topo = document.querySelector('.topo');
   const flores = $$('[data-deriva]');
   const links = $$('.menu a');

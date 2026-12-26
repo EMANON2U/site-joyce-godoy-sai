@@ -32,8 +32,9 @@ Para ver no computador, abra o `index.html`.
 
 | Mudança | Onde |
 |---|---|
-| Foto do consultório | a atual é ilustrativa, gerada por IA: trocar `img/consultorio.jpg` e apagar o `figcaption` |
+| Foto do consultório | a atual é ilustrativa, gerada por IA: trocar `img/consultorio.webp` e apagar o `figcaption` |
 | Logo e ícone da aba | `img/marca-*.svg`, `img/favicon.svg`, `img/favicon-32.png`, `img/icone-180.png` |
+| Buscadores | `sitemap.xml`, `robots.txt`, `llms.txt`, canônica e dados estruturados no `index.html`. O `robots.txt` só vale quando o site tiver domínio próprio |
 | Prévia do link | `img/previa.jpg` (1200×630) e as linhas `og:` do `index.html` |
 | Próximo recesso | texto e `data-fim` no `index.html` |
 | Material "Metas e Reflexões" | endereço do botão "Baixar o material" |
